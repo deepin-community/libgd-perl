@@ -1,3 +1,10 @@
+libgd-perl (2.78-1+deb13u1) trixie-security; urgency=high
+
+  * Team upload.
+  * Fix CVE-2026-11526: command injection via 2-arg open() in _make_filehandle
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Fri, 12 Jun 2026 21:59:30 +0200
+
 libgd-perl (2.78-1) unstable; urgency=medium
 
   * Team upload.
